@@ -1,0 +1,185 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+
+/* Begin PBXBuildFile section */
+        1A1111111111111111111111 /* OmniAssistApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1111111111111111111101 /* OmniAssistApp.swift */; };
+        1A1111111111111111111112 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1111111111111111111102 /* ContentView.swift */; };
+        1A1111111111111111111113 /* ComposeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1111111111111111111103 /* ComposeView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+        1A1111111111111111111100 /* OmniAssist.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = OmniAssist.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        1A1111111111111111111101 /* OmniAssistApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OmniAssistApp.swift; sourceTree = "<group>"; };
+        1A1111111111111111111102 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+        1A1111111111111111111103 /* ComposeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposeView.swift; sourceTree = "<group>"; };
+        1A1111111111111111111104 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+        1A1111111111111111111200 /* OmniAssist */ = {
+            isa = PBXGroup;
+            children = (
+                1A1111111111111111111101 /* OmniAssistApp.swift */,
+                1A1111111111111111111102 /* ContentView.swift */,
+                1A1111111111111111111103 /* ComposeView.swift */,
+                1A1111111111111111111104 /* Info.plist */,
+            );
+            path = OmniAssist;
+            sourceTree = "<group>";
+        };
+        1A1111111111111111111201 /* Products */ = {
+            isa = PBXGroup;
+            children = (
+                1A1111111111111111111100 /* OmniAssist.app */,
+            );
+            name = Products;
+            sourceTree = "<group>";
+        };
+        1A1111111111111111111202 /* Root */ = {
+            isa = PBXGroup;
+            children = (
+                1A1111111111111111111200 /* OmniAssist */,
+                1A1111111111111111111201 /* Products */,
+            );
+            sourceTree = "<group>";
+        };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+        1A1111111111111111111300 /* OmniAssist */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = 1A1111111111111111111400 /* Build configuration list for PBXNativeTarget "OmniAssist" */;
+            buildPhases = (
+                1A1111111111111111111500 /* Sources */,
+                1A1111111111111111111501 /* Frameworks */,
+                1A1111111111111111111502 /* Resources */,
+            );
+            buildRules = ();
+            dependencies = ();
+            name = OmniAssist;
+            productName = OmniAssist;
+            productReference = 1A1111111111111111111100 /* OmniAssist.app */;
+            productType = "com.apple.product-type.application";
+        };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+        1A1111111111111111111600 /* Project object */ = {
+            isa = PBXProject;
+            buildConfigurationList = 1A1111111111111111111700 /* Build configuration list for PBXProject "OmniAssist" */;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = en;
+            hasScannedForEncodings = 0;
+            mainGroup = 1A1111111111111111111202 /* Root */;
+            productRefGroup = 1A1111111111111111111201 /* Products */;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (
+                1A1111111111111111111300 /* OmniAssist */,
+            );
+        };
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+        1A1111111111111111111500 /* Sources */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                1A1111111111111111111111 /* OmniAssistApp.swift in Sources */,
+                1A1111111111111111111112 /* ContentView.swift in Sources */,
+                1A1111111111111111111113 /* ComposeView.swift in Sources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXFrameworksBuildPhase section */
+        1A1111111111111111111501 /* Frameworks */ = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = ();
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+        1A1111111111111111111502 /* Resources */ = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = ();
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+        1A1111111111111111111800 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                INFOPLIST_FILE = OmniAssist/Info.plist;
+                PRODUCT_BUNDLE_IDENTIFIER = com.omniassist.ios;
+                PRODUCT_NAME = OmniAssist;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Debug;
+        };
+        1A1111111111111111111801 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                INFOPLIST_FILE = OmniAssist/Info.plist;
+                PRODUCT_BUNDLE_IDENTIFIER = com.omniassist.ios;
+                PRODUCT_NAME = OmniAssist;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Release;
+        };
+        1A1111111111111111111900 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CODE_SIGN_STYLE = Automatic;
+                IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+                PRODUCT_NAME = OmniAssist;
+                SWIFT_VERSION = 5.0;
+            };
+            name = Debug;
+        };
+        1A1111111111111111111901 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CODE_SIGN_STYLE = Automatic;
+                IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+                PRODUCT_NAME = OmniAssist;
+                SWIFT_VERSION = 5.0;
+            };
+            name = Release;
+        };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+        1A1111111111111111111700 /* Build configuration list for PBXProject "OmniAssist" */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                1A1111111111111111111900 /* Debug */,
+                1A1111111111111111111901 /* Release */,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        1A1111111111111111111400 /* Build configuration list for PBXNativeTarget "OmniAssist" */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                1A1111111111111111111800 /* Debug */,
+                1A1111111111111111111801 /* Release */,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+/* End XCConfigurationList section */
+    };
+    rootObject = 1A1111111111111111111600 /* Project object */;
+}

@@ -1,0 +1,18 @@
+CREATE TABLE health_entries (
+    id TEXT NOT NULL PRIMARY KEY,
+    date INTEGER NOT NULL,
+    waterMl INTEGER NOT NULL,
+    steps INTEGER NOT NULL,
+    sleepHours REAL NOT NULL,
+    mood INTEGER NOT NULL
+);
+
+selectAll:
+SELECT * FROM health_entries;
+
+insert:
+INSERT OR REPLACE INTO health_entries(id, date, waterMl, steps, sleepHours, mood)
+VALUES (?, ?, ?, ?, ?, ?);
+
+deleteById:
+DELETE FROM health_entries WHERE id = ?;

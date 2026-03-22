@@ -1,0 +1,155 @@
+{
+  "destinations": [
+    {
+      "destinationName": "Goa",
+      "averageDailyCost": 2500,
+      "categories": ["beach", "heritage", "adventure", "nature"],
+      "attractions": [
+        {"name": "Baga Beach", "category": "beach", "estimatedCost": 500, "recommendedDurationHours": 3},
+        {"name": "Fort Aguada", "category": "heritage", "estimatedCost": 400, "recommendedDurationHours": 2},
+        {"name": "Scuba Diving", "category": "adventure", "estimatedCost": 3500, "recommendedDurationHours": 4},
+        {"name": "Dudhsagar Falls", "category": "nature", "estimatedCost": 1500, "recommendedDurationHours": 5},
+        {"name": "Basilica of Bom Jesus", "category": "heritage", "estimatedCost": 300, "recommendedDurationHours": 2},
+        {"name": "Candolim Beach", "category": "beach", "estimatedCost": 400, "recommendedDurationHours": 3},
+        {"name": "Anjuna Flea Market", "category": "heritage", "estimatedCost": 600, "recommendedDurationHours": 2},
+        {"name": "Cruise on Mandovi", "category": "adventure", "estimatedCost": 1200, "recommendedDurationHours": 2},
+        {"name": "Chapora Fort", "category": "heritage", "estimatedCost": 350, "recommendedDurationHours": 2}
+      ]
+    },
+    {
+      "destinationName": "Manali",
+      "averageDailyCost": 2200,
+      "categories": ["adventure", "nature", "heritage"],
+      "attractions": [
+        {"name": "Solang Valley", "category": "adventure", "estimatedCost": 1800, "recommendedDurationHours": 4},
+        {"name": "Rohtang Pass", "category": "nature", "estimatedCost": 2500, "recommendedDurationHours": 6},
+        {"name": "Hadimba Temple", "category": "heritage", "estimatedCost": 300, "recommendedDurationHours": 2},
+        {"name": "Old Manali Walk", "category": "nature", "estimatedCost": 200, "recommendedDurationHours": 3},
+        {"name": "Vashisht Hot Springs", "category": "nature", "estimatedCost": 400, "recommendedDurationHours": 2},
+        {"name": "Beas River Rafting", "category": "adventure", "estimatedCost": 1600, "recommendedDurationHours": 3},
+        {"name": "Jogini Falls", "category": "nature", "estimatedCost": 600, "recommendedDurationHours": 4},
+        {"name": "Mall Road", "category": "heritage", "estimatedCost": 500, "recommendedDurationHours": 2}
+      ]
+    },
+    {
+      "destinationName": "Jaipur",
+      "averageDailyCost": 2000,
+      "categories": ["heritage", "culture"],
+      "attractions": [
+        {"name": "Amber Fort", "category": "heritage", "estimatedCost": 800, "recommendedDurationHours": 4},
+        {"name": "Hawa Mahal", "category": "heritage", "estimatedCost": 300, "recommendedDurationHours": 2},
+        {"name": "City Palace", "category": "heritage", "estimatedCost": 700, "recommendedDurationHours": 3},
+        {"name": "Jantar Mantar", "category": "heritage", "estimatedCost": 400, "recommendedDurationHours": 2},
+        {"name": "Albert Hall Museum", "category": "heritage", "estimatedCost": 500, "recommendedDurationHours": 2},
+        {"name": "Nahargarh Fort", "category": "heritage", "estimatedCost": 600, "recommendedDurationHours": 3},
+        {"name": "Jaipur Bazaars", "category": "culture", "estimatedCost": 700, "recommendedDurationHours": 3},
+        {"name": "Chokhi Dhani", "category": "culture", "estimatedCost": 1200, "recommendedDurationHours": 4}
+      ]
+    },
+    {
+      "destinationName": "Delhi",
+      "averageDailyCost": 2300,
+      "categories": ["heritage", "culture"],
+      "attractions": [
+        {"name": "Red Fort", "category": "heritage", "estimatedCost": 500, "recommendedDurationHours": 3},
+        {"name": "India Gate", "category": "heritage", "estimatedCost": 300, "recommendedDurationHours": 2},
+        {"name": "Qutub Minar", "category": "heritage", "estimatedCost": 500, "recommendedDurationHours": 3},
+        {"name": "Humayun's Tomb", "category": "heritage", "estimatedCost": 500, "recommendedDurationHours": 3},
+        {"name": "Lotus Temple", "category": "heritage", "estimatedCost": 200, "recommendedDurationHours": 2},
+        {"name": "Chandni Chowk Food Walk", "category": "culture", "estimatedCost": 900, "recommendedDurationHours": 3},
+        {"name": "Akshardham", "category": "heritage", "estimatedCost": 600, "recommendedDurationHours": 3},
+        {"name": "National Museum", "category": "heritage", "estimatedCost": 400, "recommendedDurationHours": 2}
+      ]
+    },
+    {
+      "destinationName": "Agra",
+      "averageDailyCost": 1800,
+      "categories": ["heritage", "culture"],
+      "attractions": [
+        {"name": "Taj Mahal", "category": "heritage", "estimatedCost": 1100, "recommendedDurationHours": 4},
+        {"name": "Agra Fort", "category": "heritage", "estimatedCost": 600, "recommendedDurationHours": 3},
+        {"name": "Mehtab Bagh", "category": "nature", "estimatedCost": 300, "recommendedDurationHours": 2},
+        {"name": "Itimad-ud-Daulah", "category": "heritage", "estimatedCost": 400, "recommendedDurationHours": 2},
+        {"name": "Fatehpur Sikri", "category": "heritage", "estimatedCost": 900, "recommendedDurationHours": 5},
+        {"name": "Kinari Bazaar", "category": "culture", "estimatedCost": 500, "recommendedDurationHours": 2},
+        {"name": "Agra Food Trail", "category": "culture", "estimatedCost": 700, "recommendedDurationHours": 3},
+        {"name": "Taj Nature Walk", "category": "nature", "estimatedCost": 350, "recommendedDurationHours": 2}
+      ]
+    },
+    {
+      "destinationName": "Udaipur",
+      "averageDailyCost": 2100,
+      "categories": ["heritage", "nature"],
+      "attractions": [
+        {"name": "City Palace", "category": "heritage", "estimatedCost": 700, "recommendedDurationHours": 3},
+        {"name": "Lake Pichola Boat Ride", "category": "nature", "estimatedCost": 800, "recommendedDurationHours": 2},
+        {"name": "Jag Mandir", "category": "heritage", "estimatedCost": 600, "recommendedDurationHours": 2},
+        {"name": "Saheliyon Ki Bari", "category": "nature", "estimatedCost": 300, "recommendedDurationHours": 2},
+        {"name": "Fateh Sagar Lake", "category": "nature", "estimatedCost": 350, "recommendedDurationHours": 2},
+        {"name": "Bagore Ki Haveli", "category": "heritage", "estimatedCost": 500, "recommendedDurationHours": 2},
+        {"name": "Monsoon Palace", "category": "heritage", "estimatedCost": 700, "recommendedDurationHours": 3},
+        {"name": "Udaipur Bazaars", "category": "culture", "estimatedCost": 500, "recommendedDurationHours": 2}
+      ]
+    },
+    {
+      "destinationName": "Mumbai",
+      "averageDailyCost": 2600,
+      "categories": ["heritage", "culture", "nature"],
+      "attractions": [
+        {"name": "Gateway of India", "category": "heritage", "estimatedCost": 300, "recommendedDurationHours": 2},
+        {"name": "Marine Drive", "category": "nature", "estimatedCost": 200, "recommendedDurationHours": 2},
+        {"name": "Elephanta Caves", "category": "heritage", "estimatedCost": 900, "recommendedDurationHours": 4},
+        {"name": "Siddhivinayak Temple", "category": "heritage", "estimatedCost": 300, "recommendedDurationHours": 2},
+        {"name": "Bandra Bandstand", "category": "culture", "estimatedCost": 300, "recommendedDurationHours": 2},
+        {"name": "Colaba Causeway", "category": "culture", "estimatedCost": 600, "recommendedDurationHours": 3},
+        {"name": "Chhatrapati Shivaji Museum", "category": "heritage", "estimatedCost": 500, "recommendedDurationHours": 3},
+        {"name": "Juhu Beach", "category": "beach", "estimatedCost": 400, "recommendedDurationHours": 3}
+      ]
+    },
+    {
+      "destinationName": "Rishikesh",
+      "averageDailyCost": 1900,
+      "categories": ["adventure", "nature", "heritage"],
+      "attractions": [
+        {"name": "Ganga Aarti", "category": "heritage", "estimatedCost": 300, "recommendedDurationHours": 2},
+        {"name": "Triveni Ghat", "category": "heritage", "estimatedCost": 200, "recommendedDurationHours": 2},
+        {"name": "River Rafting", "category": "adventure", "estimatedCost": 1600, "recommendedDurationHours": 3},
+        {"name": "Neelkanth Mahadev Temple", "category": "heritage", "estimatedCost": 500, "recommendedDurationHours": 3},
+        {"name": "Beatles Ashram", "category": "heritage", "estimatedCost": 400, "recommendedDurationHours": 2},
+        {"name": "Yoga Session", "category": "culture", "estimatedCost": 600, "recommendedDurationHours": 2},
+        {"name": "Ram Jhula", "category": "heritage", "estimatedCost": 200, "recommendedDurationHours": 1},
+        {"name": "Bungee Jumping", "category": "adventure", "estimatedCost": 3500, "recommendedDurationHours": 2}
+      ]
+    },
+    {
+      "destinationName": "Munnar",
+      "averageDailyCost": 2000,
+      "categories": ["nature", "adventure"],
+      "attractions": [
+        {"name": "Tea Gardens", "category": "nature", "estimatedCost": 300, "recommendedDurationHours": 2},
+        {"name": "Eravikulam National Park", "category": "nature", "estimatedCost": 500, "recommendedDurationHours": 3},
+        {"name": "Mattupetty Dam", "category": "nature", "estimatedCost": 400, "recommendedDurationHours": 2},
+        {"name": "Top Station", "category": "nature", "estimatedCost": 600, "recommendedDurationHours": 3},
+        {"name": "Echo Point", "category": "nature", "estimatedCost": 300, "recommendedDurationHours": 1},
+        {"name": "Anamudi Trek", "category": "adventure", "estimatedCost": 1800, "recommendedDurationHours": 5},
+        {"name": "Kundala Lake", "category": "nature", "estimatedCost": 400, "recommendedDurationHours": 2},
+        {"name": "Spice Plantation Tour", "category": "culture", "estimatedCost": 700, "recommendedDurationHours": 2}
+      ]
+    },
+    {
+      "destinationName": "Leh-Ladakh",
+      "averageDailyCost": 3000,
+      "categories": ["adventure", "nature", "heritage"],
+      "attractions": [
+        {"name": "Pangong Lake", "category": "nature", "estimatedCost": 1800, "recommendedDurationHours": 5},
+        {"name": "Nubra Valley", "category": "nature", "estimatedCost": 2000, "recommendedDurationHours": 6},
+        {"name": "Khardung La", "category": "adventure", "estimatedCost": 1500, "recommendedDurationHours": 4},
+        {"name": "Magnetic Hill", "category": "nature", "estimatedCost": 500, "recommendedDurationHours": 2},
+        {"name": "Leh Palace", "category": "heritage", "estimatedCost": 600, "recommendedDurationHours": 2},
+        {"name": "Shanti Stupa", "category": "heritage", "estimatedCost": 400, "recommendedDurationHours": 2},
+        {"name": "Zanskar River Camp", "category": "adventure", "estimatedCost": 2500, "recommendedDurationHours": 6},
+        {"name": "Thiksey Monastery", "category": "heritage", "estimatedCost": 500, "recommendedDurationHours": 2}
+      ]
+    }
+  ]
+}

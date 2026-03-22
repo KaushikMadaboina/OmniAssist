@@ -1,0 +1,22 @@
+CREATE TABLE notes (
+    id TEXT NOT NULL PRIMARY KEY,
+    title TEXT NOT NULL,
+    content TEXT NOT NULL,
+    updatedAt INTEGER NOT NULL,
+    tags TEXT,
+    folder TEXT,
+    pinned INTEGER NOT NULL DEFAULT 0
+);
+
+selectAll:
+SELECT * FROM notes;
+
+search:
+SELECT * FROM notes WHERE title LIKE ? OR content LIKE ?;
+
+upsert:
+INSERT OR REPLACE INTO notes(id, title, content, updatedAt, tags, folder, pinned)
+VALUES (?, ?, ?, ?, ?, ?, ?);
+
+deleteById:
+DELETE FROM notes WHERE id = ?;

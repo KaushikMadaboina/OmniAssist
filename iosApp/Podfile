@@ -1,0 +1,6 @@
+platform :ios, '14.0'
+use_frameworks!
+
+target 'OmniAssist' do
+  pod 'Shared', :path => '../shared'
+end

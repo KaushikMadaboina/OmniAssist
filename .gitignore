@@ -1,0 +1,18 @@
+# Gradle and build outputs
+.gradle/
+.gradle-tools/
+**/build/
+
+# Local SDK config
+local.properties
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kotlin/Native
+**/*.klib

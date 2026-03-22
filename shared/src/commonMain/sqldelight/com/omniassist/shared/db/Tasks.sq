@@ -1,0 +1,22 @@
+CREATE TABLE tasks (
+    id TEXT NOT NULL PRIMARY KEY,
+    title TEXT NOT NULL,
+    details TEXT,
+    dueDate INTEGER,
+    isCompleted INTEGER NOT NULL,
+    recurrence TEXT,
+    priority TEXT NOT NULL DEFAULT 'MEDIUM'
+);
+
+selectAll:
+SELECT * FROM tasks;
+
+selectById:
+SELECT * FROM tasks WHERE id = ?;
+
+upsert:
+INSERT OR REPLACE INTO tasks(id, title, details, dueDate, isCompleted, recurrence, priority)
+VALUES (?, ?, ?, ?, ?, ?, ?);
+
+deleteById:
+DELETE FROM tasks WHERE id = ?;

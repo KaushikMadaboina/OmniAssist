@@ -1,0 +1,18 @@
+CREATE TABLE transactions (
+    id TEXT NOT NULL PRIMARY KEY,
+    date INTEGER NOT NULL,
+    amount REAL NOT NULL,
+    type TEXT NOT NULL,
+    category TEXT NOT NULL,
+    note TEXT
+);
+
+selectAll:
+SELECT * FROM transactions;
+
+upsert:
+INSERT OR REPLACE INTO transactions(id, date, amount, type, category, note)
+VALUES (?, ?, ?, ?, ?, ?);
+
+deleteById:
+DELETE FROM transactions WHERE id = ?;

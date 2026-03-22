@@ -1,0 +1,19 @@
+CREATE TABLE trips (
+    id TEXT NOT NULL PRIMARY KEY,
+    title TEXT NOT NULL,
+    startDate INTEGER NOT NULL,
+    endDate INTEGER NOT NULL,
+    location TEXT NOT NULL,
+    itinerary TEXT NOT NULL,
+    packingList TEXT NOT NULL
+);
+
+selectAll:
+SELECT * FROM trips;
+
+upsert:
+INSERT OR REPLACE INTO trips(id, title, startDate, endDate, location, itinerary, packingList)
+VALUES (?, ?, ?, ?, ?, ?, ?);
+
+deleteById:
+DELETE FROM trips WHERE id = ?;
